@@ -1,0 +1,8 @@
+{
+  "appId": "com.bookfair.companion",
+  "appName": "رفيق معرض الكتاب",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
