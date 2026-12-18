@@ -15,7 +15,7 @@ jobs:
       - name: Arrange files
         run: |
           mkdir -p www assets
-          cp app/index.html www/index.html
+          cp app.html www/index.html
           cp icon-only.png icon-foreground.png icon-background.png splash.png splash-dark.png assets/
       - run: npm install
       - run: npx cap add android
