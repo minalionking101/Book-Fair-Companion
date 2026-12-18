@@ -14,13 +14,10 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - name: Arrange files
         run: |
-          mkdir -p www assets
+          mkdir -p www
           cp app.html www/index.html
-          cp icon-only.png icon-foreground.png icon-background.png splash.png splash-dark.png assets/
       - run: npm install
       - run: npx cap add android
-      - run: npx capacitor-assets generate --android
-        continue-on-error: true
       - run: npx cap sync android
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
